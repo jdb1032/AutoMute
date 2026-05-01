@@ -39,6 +39,7 @@ endif()
 add_subdirectory(JUCE)
 
 # ── Plugin formats ───────────────────────────────────────────────────────────
+# Add STANDALONE HERE if needed
 set(PLUGIN_FORMATS VST3)
 
 if(APPLE)
