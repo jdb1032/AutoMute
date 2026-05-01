@@ -1,0 +1,67 @@
+# AutoMute – .clang-format
+# Based on JUCE's own clang-format style (LLVM base, JUCE customisations)
+---
+Language:        Cpp
+BasedOnStyle:    LLVM
+
+# Indentation
+IndentWidth:             4
+TabWidth:                4
+UseTab:                  Never
+ContinuationIndentWidth: 4
+
+# Alignment
+AlignAfterOpenBracket:              Align
+AlignConsecutiveAssignments:        Consecutive
+AlignConsecutiveDeclarations:       false
+AlignEscapedNewlines:               Left
+AlignOperands:                      true
+AlignTrailingComments:              true
+
+# Allow short forms
+AllowShortBlocksOnASingleLine:      Empty
+AllowShortCaseLabelsOnASingleLine:  false
+AllowShortFunctionsOnASingleLine:   Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLambdasOnASingleLine:     Inline
+AllowShortLoopsOnASingleLine:       false
+
+# Braces
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterClass:             true
+  AfterControlStatement:  MultiLine
+  AfterEnum:              false
+  AfterFunction:          true
+  AfterNamespace:         false
+  AfterStruct:            true
+  AfterUnion:             false
+  BeforeCatch:            true
+  BeforeElse:             true
+  IndentBraces:           false
+  SplitEmptyFunction:     false
+  SplitEmptyRecord:       false
+
+# Column limit
+ColumnLimit:     100
+
+# Includes
+IncludeBlocks:           Regroup
+SortIncludes:            CaseSensitive
+
+# Namespace
+NamespaceIndentation: None
+CompactNamespaces:     false
+
+# Pointers / references
+PointerAlignment:   Left
+ReferenceAlignment: Left
+
+# Misc
+SpaceAfterCStyleCast:                  false
+SpaceBeforeParens:                     ControlStatements
+SpacesInAngles:                        false
+SpacesInContainerLiterals:             false
+SpacesInParentheses:                   false
+SpacesInSquareBrackets:                false
+Standard:                              c++17
