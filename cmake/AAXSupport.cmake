@@ -9,7 +9,7 @@
 #        macOS:   open AAX_SDK/AAX_SDK.xcodeproj, build Release
 #   3. Pass -DAAX_SDK_PATH=/path/to/aax_sdk to cmake
 # ──────────────────────────────────────────────────────────────────────────────
-
+message(STATUS "[AAXSupport] AAX_SDK_PATH = ${AAX_SDK_PATH}")
 if(TARGET AAXSDK)
     return()   # already defined (e.g. by a parent project)
 endif()

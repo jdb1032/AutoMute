@@ -25,7 +25,7 @@ set DO_CLEAN=0
 :: ── Parse arguments ───────────────────────────────────────────────────────────
 :parse_args
 if "%~1"=="" goto end_parse
-if /i "%~1"=="--aax"    ( set AAX_SDK_PATH=%~2 & shift & shift & goto parse_args )
+if /i "%~1"=="--aax"    ( set "AAX_SDK_PATH=%~2" & shift & shift & goto parse_args )
 if /i "%~1"=="--config" ( set BUILD_CONFIG=%~2  & shift & shift & goto parse_args )
 if /i "%~1"=="--clean"  ( set DO_CLEAN=1        & shift         & goto parse_args )
 if /i "%~1"=="--help"   goto show_help
